@@ -319,7 +319,7 @@ o<120> if [#<slow_probe_fr> GT 0]
   o<125> if [#<_task> EQ 1]
     F[#<slow_probe_fr>]    (set probe slow feedrate)
   o<125> endif
-  G38.2 Z-[#<retract_distance> * 2]    (slow tool probe)
+  G38.4 Z[#<retract_distance> * 2]    (slow tool probe in Z+, stop on signal release)
   ;#<z_slow_probe> = #5063
   G1 F#<traverse_fr> Z[#<retract_distance>]
   G90

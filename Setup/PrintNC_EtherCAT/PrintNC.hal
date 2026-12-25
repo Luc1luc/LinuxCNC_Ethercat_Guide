@@ -5,7 +5,7 @@
 # Load kinematics and motion modules
 loadrt [KINS]KINEMATICS
 loadrt [EMCMOT]EMCMOT servo_period_nsec=1000000 num_joints=3 num_dio=18
-loadrt logic names=estop personality=0x103
+loadrt logic names=estop personality=0x102
 addf estop servo-thread
 
 # Load EtherCAT configuration from XML
@@ -246,8 +246,7 @@ net machine-is-enabled        <=  motion.motion-enabled
 #******************************
 
 net estopgui_in iocontrol.0.user-enable-out estop.in-00
-net tls-over-in estop.in-01
-net spindle.comm-ok lcec.0.3G3AX-MX2-ECT.slave-state-op estop.in-02
+net spindle.comm-ok lcec.0.3G3AX-MX2-ECT.slave-state-op estop.in-01
 
 net estop-out estop.and
 
