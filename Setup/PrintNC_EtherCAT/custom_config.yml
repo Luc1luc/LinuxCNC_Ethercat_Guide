@@ -8,7 +8,7 @@ data_plugins:
   tooltable:
     provider: qtpyvcp.plugins.tool_table:ToolTable
     kwargs:
-      columns: TZDR
+      columns: TZDIR
 
   offsettable:
     provider: qtpyvcp.plugins.offset_table:OffsetTable

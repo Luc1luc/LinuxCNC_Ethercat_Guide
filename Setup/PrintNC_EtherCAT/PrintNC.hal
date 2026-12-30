@@ -69,13 +69,13 @@ net max-home-z     <=  lcec.0.1008_1.din-2-not
 net tls-clean-out   motion.digital-out-04   => lcec.0.2008_2.dout-4
 
 # --- PROBE-IN ---
-net probe-in     <=  lcec.0.1008_1.din-4
+net probe-in     <=  lcec.0.1008_2.din-6-not
+
+# --- PROBE-ERROR ---
+net probe-error     <=  lcec.0.1008_2.din-7-not
 
 # --- TLS-Normal-IN ---
 net tls-in       <=  lcec.0.1008_2.din-0-not
-
-# --- TLS-Overtravel-IN ---
-net tls-over-in  <=  lcec.0.1008_2.din-1
 
 loadrt or2 names=or.probeortls
 addf or.probeortls servo-thread
